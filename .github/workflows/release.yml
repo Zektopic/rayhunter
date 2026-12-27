@@ -8,6 +8,9 @@ on:
 env:
   GH_TOKEN: ${{ github.token }}
 
+permissions:
+  contents: read
+
 jobs:
   check_version_same:
     runs-on: [self-hosted, manupa-hnx]

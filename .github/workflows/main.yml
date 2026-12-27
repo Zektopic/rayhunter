@@ -17,6 +17,9 @@ env:
   FILE_IW: ../../wpa-supplicant/iw
   RUSTFLAGS: "-Dwarnings"
 
+permissions:
+  contents: read
+
 jobs:
   files_changed:
     name: Detect file changes
